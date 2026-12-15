@@ -1,7 +1,6 @@
 # FileSenseAI
 
-FileSenseAI is an an AI-powered file organizer that reads every file in a folder you choose, understands what each one is actually about using AI embeddings, groups them into topic clusters, has an AI name each topic, and reorganizes the folder so you end up with zero loose files, just a clean set of folders
-
+FileSenseAI is an an AI-powered file organizer that reads every file in a folder you choose, understands what each one is actually about using AI embeddings, groups them into topic clusters, has an AI name each topic, and reorganizes them into folders
 <p align="center">
   <img src="images/image1.png" alt="FileSenseAI folder browser" width="49%" />
   &nbsp;
