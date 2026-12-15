@@ -43,14 +43,33 @@ FileSenseAI is an an AI-powered file organizer that reads every file in a folder
 ## Installation
 
 **Clone the repository:**
+```bash
+git clone https://github.com/MrZuberi/FileSenseAI.git
+cd FileSenseAI
+```
+
+**Set your Cohere API key:**
+```bash
+# macOS / Linux
+export COHERE_API_KEY="your-api-key-here"
+
+# Windows (PowerShell)
+$env:COHERE_API_KEY="your-api-key-here"
+```
 
 **Build:**
+```bash
+mvn clean package
+```
 
 **Run:**
+```bash
+mvn spring-boot:run
+```
 
-A browser tab opens automatically at `http://localhost:8080`.
+A browser tab opens automatically at `http://localhost:8080`
 
-## Using It
+## Usage
 
 1. The browser UI opens showing your home folder, click into subfolders to navigate
 2. Once you're in the folder you want organized, click "Organize This Folder"
